@@ -3,9 +3,9 @@
 [![CI](https://github.com/alexandryasukaitisss-cmd/ambient-display-macos/actions/workflows/ci.yml/badge.svg)](https://github.com/alexandryasukaitisss-cmd/ambient-display-macos/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/alexandryasukaitisss-cmd/ambient-display-macos)](https://github.com/alexandryasukaitisss-cmd/ambient-display-macos/releases)
 [![macOS 14+](https://img.shields.io/badge/macOS-14%2B-black?logo=apple)](https://github.com/alexandryasukaitisss-cmd/ambient-display-macos)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 
-[Русский](README.ru.md) · [Releases](https://github.com/alexandryasukaitisss-cmd/ambient-display-macos/releases) · [MIT](LICENSE)
+[Русский](README.ru.md) · [Releases](https://github.com/alexandryasukaitisss-cmd/ambient-display-macos/releases) · [Apache 2.0](LICENSE)
 
 **True auto-brightness for external DDC monitors on macOS — using brief local webcam light sampling and BetterDisplay hardware DDC control.**
 
@@ -68,4 +68,4 @@ swift test
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+Apache License 2.0. See [LICENSE](LICENSE).
