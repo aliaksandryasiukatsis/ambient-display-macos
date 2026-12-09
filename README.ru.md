@@ -1,11 +1,11 @@
 # AmbientDisplay
 
-[![CI](https://github.com/alexandryasukaitisss-cmd/ambient-display-macos/actions/workflows/ci.yml/badge.svg)](https://github.com/alexandryasukaitisss-cmd/ambient-display-macos/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/alexandryasukaitisss-cmd/ambient-display-macos)](https://github.com/alexandryasukaitisss-cmd/ambient-display-macos/releases)
-[![macOS 14+](https://img.shields.io/badge/macOS-14%2B-black?logo=apple)](https://github.com/alexandryasukaitisss-cmd/ambient-display-macos)
+[![CI](https://github.com/aliaksandryasiukatsis/ambient-display-macos/actions/workflows/ci.yml/badge.svg)](https://github.com/aliaksandryasiukatsis/ambient-display-macos/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/aliaksandryasiukatsis/ambient-display-macos)](https://github.com/aliaksandryasiukatsis/ambient-display-macos/releases)
+[![macOS 14+](https://img.shields.io/badge/macOS-14%2B-black?logo=apple)](https://github.com/aliaksandryasiukatsis/ambient-display-macos)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 
-[English](README.md) · [Релизы](https://github.com/alexandryasukaitisss-cmd/ambient-display-macos/releases) · [Apache 2.0](LICENSE)
+[English](README.md) · [Релизы](https://github.com/aliaksandryasiukatsis/ambient-display-macos/releases) · [Apache 2.0](LICENSE)
 
 **Автояркость для любого внешнего DDC-монитора на macOS — короткий локальный замер освещённости с веб-камеры и плавная аппаратная регулировка через BetterDisplay.**
 
@@ -25,12 +25,12 @@
 ### Homebrew (рекомендуется)
 
 ```sh
-brew install --cask alexandryasukaitisss-cmd/tap/ambientdisplay
+brew install --cask aliaksandryasiukatsis/tap/ambientdisplay
 ```
 
 ### Прямое скачивание
 
-Скачайте `AmbientDisplay-0.3.0-macos-arm64.zip` из [GitHub Releases](https://github.com/alexandryasukaitisss-cmd/ambient-display-macos/releases), распакуйте и перенесите `AmbientDisplay.app` в `/Applications`.
+Скачайте `AmbientDisplay-0.3.0-macos-arm64.zip` из [GitHub Releases](https://github.com/aliaksandryasiukatsis/ambient-display-macos/releases), распакуйте и перенесите `AmbientDisplay.app` в `/Applications`.
 
 > [!NOTE]
 > **Первый запуск на macOS (без платной нотаризации Apple):** Готовые сборки подписаны ad-hoc, поэтому при первом запуске Gatekeeper покажет предупреждение *«Apple не удалось подтвердить, что файл «AmbientDisplay» не содержит вредоносного ПО»*. Чтобы открыть один раз:
@@ -40,7 +40,7 @@ brew install --cask alexandryasukaitisss-cmd/tap/ambientdisplay
 ### Сборка из исходников
 
 ```sh
-git clone https://github.com/alexandryasukaitisss-cmd/ambient-display-macos.git
+git clone https://github.com/aliaksandryasiukatsis/ambient-display-macos.git
 cd ambient-display-macos
 chmod +x script/build_and_run.sh
 ./script/build_and_run.sh --run

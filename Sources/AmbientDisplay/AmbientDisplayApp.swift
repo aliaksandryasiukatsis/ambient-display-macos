@@ -340,7 +340,7 @@ struct AmbientDisplayApp: App {
     @NSApplicationDelegateAdaptor(AppDelegate.self) private var appDelegate
     @StateObject private var controller: AmbientDisplayController
     @StateObject private var updater = GitHubCommitUpdater(
-        repository: "alexandryasukaitisss-cmd/ambient-display-macos",
+        repository: "aliaksandryasiukatsis/ambient-display-macos",
         bundleName: "AmbientDisplay.app",
         executableName: "AmbientDisplay"
     )

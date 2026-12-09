@@ -1,11 +1,11 @@
 # AmbientDisplay
 
-[![CI](https://github.com/alexandryasukaitisss-cmd/ambient-display-macos/actions/workflows/ci.yml/badge.svg)](https://github.com/alexandryasukaitisss-cmd/ambient-display-macos/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/alexandryasukaitisss-cmd/ambient-display-macos)](https://github.com/alexandryasukaitisss-cmd/ambient-display-macos/releases)
-[![macOS 14+](https://img.shields.io/badge/macOS-14%2B-black?logo=apple)](https://github.com/alexandryasukaitisss-cmd/ambient-display-macos)
+[![CI](https://github.com/aliaksandryasiukatsis/ambient-display-macos/actions/workflows/ci.yml/badge.svg)](https://github.com/aliaksandryasiukatsis/ambient-display-macos/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/aliaksandryasiukatsis/ambient-display-macos)](https://github.com/aliaksandryasiukatsis/ambient-display-macos/releases)
+[![macOS 14+](https://img.shields.io/badge/macOS-14%2B-black?logo=apple)](https://github.com/aliaksandryasiukatsis/ambient-display-macos)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 
-[Русский](README.ru.md) · [Releases](https://github.com/alexandryasukaitisss-cmd/ambient-display-macos/releases) · [Apache 2.0](LICENSE)
+[Русский](README.ru.md) · [Releases](https://github.com/aliaksandryasiukatsis/ambient-display-macos/releases) · [Apache 2.0](LICENSE)
 
 **True auto-brightness for external DDC monitors on macOS — using brief local webcam light sampling and BetterDisplay hardware DDC control.**
 
@@ -33,12 +33,12 @@ Apple Studio Display and MacBook Pro screens automatically adapt to room lightin
 ### Homebrew (recommended)
 
 ```sh
-brew install --cask alexandryasukaitisss-cmd/tap/ambientdisplay
+brew install --cask aliaksandryasiukatsis/tap/ambientdisplay
 ```
 
 ### Direct download
 
-Download `AmbientDisplay-0.3.0-macos-arm64.zip` from [GitHub Releases](https://github.com/alexandryasukaitisss-cmd/ambient-display-macos/releases), unzip, and move `AmbientDisplay.app` into `/Applications`.
+Download `AmbientDisplay-0.3.0-macos-arm64.zip` from [GitHub Releases](https://github.com/aliaksandryasiukatsis/ambient-display-macos/releases), unzip, and move `AmbientDisplay.app` into `/Applications`.
 
 > [!NOTE]
 > **First launch on macOS (not Apple-notarized):** Prebuilt releases are ad-hoc signed, so macOS Gatekeeper will show *"Apple could not verify 'AmbientDisplay' is free of malware"* on first launch. To open it once:
@@ -48,7 +48,7 @@ Download `AmbientDisplay-0.3.0-macos-arm64.zip` from [GitHub Releases](https://g
 ### Build from source (Swift 6)
 
 ```sh
-git clone https://github.com/alexandryasukaitisss-cmd/ambient-display-macos.git
+git clone https://github.com/aliaksandryasiukatsis/ambient-display-macos.git
 cd ambient-display-macos
 chmod +x script/build_and_run.sh
 ./script/build_and_run.sh --run
